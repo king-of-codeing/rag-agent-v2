@@ -10,7 +10,7 @@ colorTo: purple
 
 sdk: gradio
 
-sdk\_version: 5.0.0
+sdk\_version: 6.0.0
 
 app\_file: app.py
 
